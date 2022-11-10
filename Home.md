@@ -1,3 +1,3 @@
-Welcome to the homebridge-awair2 wiki!
+Welcome to the homebridge-awair2 Wiki!
 
 In this Wiki you will learn how to install and configure the homebridge-awair2 plugin. If you are new to HomeKit and homebridge, Section 7 covers how to set up your own homebridge server.
