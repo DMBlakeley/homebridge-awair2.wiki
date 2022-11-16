@@ -6,7 +6,7 @@ In this Wiki you will learn how to install and configure the homebridge-awair2 p
 
 <u><h3 align=center>NOTES:</h3></u>
 
-`v5.10.x` removes support for Awair v1, Awair Glow, and Awair Glow-C. These devices have been "sunsetted" by Awair as of 30 November 2022. As a reult these devices are no longer supported by the Awair iOS app or the Awair Cloud which the plugin relies on.
+`v5.10.x` removes support for Awair v1 (including Awair Baby), Awair Glow, and Awair Glow-C. These devices have been "sunsetted" by Awair as of 30 November 2022. These devices are no longer supported by the Awair iOS app or the Awair Cloud which the plugin relies on. Additional details can be found [here](https://support.getawair.com/hc/en-us/articles/9948422782999-How-to-identify-device-models-and-features-that-will-close-by-Nov-30-2022).
 
 `v5.9.x` introduced binary limit switches for VOC and PM2.5. The switches are implemented as dummy `occupancy sensors` and can be used to trigger HomeKit automations.
 
