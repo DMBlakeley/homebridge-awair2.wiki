@@ -3,7 +3,7 @@
 ### Awair
 - [Awair Product Overview](https://support.getawair.com/hc/en-us)
 - [Awair Cloud API Documentation](https://docs.developer.getawair.com/)
-- [Awair Local API Documentation](https://docs.google.com/document/d/1001C-ro_ig7aEyz0GiWUiiJn0M6DLj47BYWj31acesg/edit)
+- [Awair Local API Documentation](https://support.getawair.com/hc/en-us/search?query=Awair+Local+API+Feature)
 - [Awair Blog](https://blog.getawair.com)
 - [Air Quality Factors Measured By Awair Element](https://support.getawair.com/hc/en-us/articles/360039242373-Air-Quality-Factors-Measured-By-Awair-Element)
 - [Understanding Volatile Organic Compounds (Chemicals)](https://support.getawair.com/hc/en-us/articles/360038744474)
